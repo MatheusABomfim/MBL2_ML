@@ -1,0 +1,5 @@
+MBL2_locus,test_used,statistic,p_value,reason
+Haplotypes MBL2,Chi-square,4.966739059383409,0.08346152517257718,Chi-square test used: all expected frequencies are adequate.
+MBL-550,Chi-square,3.2545203588681852,0.19646712205974867,Chi-square test used: all expected frequencies are adequate.
+MBL -221,Chi-square (invalid),0.8610883050538224,0.6501552148466907,"Chi-square assumptions violated (low expected frequencies), but Fisher's exact test is not applicable to non-2x2 tables."
+MBL EXON,Chi-square (invalid),1.9848125296630283,0.37068365397095215,"Chi-square assumptions violated (low expected frequencies), but Fisher's exact test is not applicable to non-2x2 tables."

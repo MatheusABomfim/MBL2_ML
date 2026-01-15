@@ -1,0 +1,5 @@
+- Sex (p-value: 0.03928)
+- Age (p-value: 0.02697)
+- Urinary symptoms (p-value: 0.00000)
+- Pain (p-value: 0.02226)
+- Neurological disorder/symptoms (p-value: 0.00000)
