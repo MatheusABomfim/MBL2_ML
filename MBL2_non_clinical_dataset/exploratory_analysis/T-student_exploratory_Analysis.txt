@@ -1,0 +1,2 @@
+- Sex (p-value: 0.03928)
+- Age (p-value: 0.02697)
