@@ -1,0 +1,10 @@
+Feature_type,Feature,Test,Control_n,Control_median,Control_IQR,HAM_TSP_n,HAM_TSP_median,HAM_TSP_IQR,H_stat,p_value,Significant,note
+IL,Human TNF,Kruskal-Wallis,96,9.180,7.370-13.280,20,8.700,8.008-12.540,0.075,0.7842,❌ NO,
+IL,Human IL-10,Kruskal-Wallis,96,16.620,14.890-16.620,20,15.750,14.890-16.620,0.000,0.9879,❌ NO,
+IL,Human IL-6,Kruskal-Wallis,96,4.030,3.870-4.120,20,3.870,3.760-4.053,5.206,0.0225,✅ YES,
+IL,Human IL-1β,Kruskal-Wallis,96,8.580,8.100-8.580,20,8.100,5.665-8.580,1.613,0.2040,❌ NO,
+IL,Human IL-8,Kruskal-Wallis,96,10.630,8.910-13.390,20,9.770,8.780-11.100,2.551,0.1102,❌ NO,
+MBL2,Haplotypes MBL2_label,Chi-Square,96,Deficient producer:31; High producer:43; Lower producer:22,,20,Deficient producer:7; High producer:13,,χ²=6.021,0.0493,✅ YES,
+MBL2,MBL-550_label,Chi-Square,96,HH:8; HL:50; LL:38,,20,HH:2; HL:7; LL:11,,χ²=1.968,0.3739,❌ NO,
+MBL2,MBL-221_label,Chi-Square,96,,,20,,,,,,"Chi-square assumptions not met (small expected counts; <5 in 3/6 cells, <1 in 2 cells)"
+MBL2,MBL EXON_label,Chi-Square,96,,,20,,,,,,"Chi-square assumptions not met (small expected counts; <5 in 2/6 cells, <1 in 1 cells)"

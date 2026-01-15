@@ -1,0 +1,21 @@
+IL,MBL2_locus,Test_type,N_valid_groups,Groups_info,H_stat,p_value,posthoc_pairs,posthoc_significant,highest_IL_genotype,highest_IL_median,lowest_IL_genotype,lowest_IL_median,note
+Human TNF,Haplotypes MBL2_label,Kruskal-Wallis,3,Deficient producer:38;High producer:56;Lower producer:22,1.968708938538691,0.3736803712583416,,,High producer,9.18,Lower producer,7.795,
+Human TNF,MBL-550_label,Kruskal-Wallis,3,HH:10;HL:57;LL:49,1.8333790153326956,0.3998405214833222,,,HL,9.18,LL,8.22,
+Human TNF,MBL-221_label,Kruskal-Wallis,2,XX:1;YX:28;YY:87,,,,,XX,13.28,YX,7.795,Fewer than 3 genotype groups with n ≥ 2 (Kruskal-Wallis not performed; valid groups=2)
+Human TNF,MBL EXON_label,Kruskal-Wallis,3,AA:68;AO:45;OO:3,2.870397153528746,0.23806808453061234,,,OO,12.54,AO,8.22,
+Human IL-10,Haplotypes MBL2_label,Kruskal-Wallis,3,Deficient producer:38;High producer:56;Lower producer:22,2.117470386984232,0.3468942871293579,,,High producer,16.62,Deficient producer,15.75,
+Human IL-10,MBL-550_label,Kruskal-Wallis,3,HH:10;HL:57;LL:49,0.5342843222810649,0.7655642302449387,,,HH,16.62,LL,16.62,
+Human IL-10,MBL-221_label,Kruskal-Wallis,2,XX:1;YX:28;YY:87,,,,,YX,16.62,XX,14.89,Fewer than 3 genotype groups with n ≥ 2 (Kruskal-Wallis not performed; valid groups=2)
+Human IL-10,MBL EXON_label,Kruskal-Wallis,3,AA:68;AO:45;OO:3,6.119119704005301,0.04690833728758901,AA vs AO:1;AA vs OO:0.0486725;AO vs OO:0.10951,AA vs OO,AA,16.62,OO,14.62,
+Human IL-6,Haplotypes MBL2_label,Kruskal-Wallis,3,Deficient producer:38;High producer:56;Lower producer:22,2.2896928691367346,0.31827278973613504,,,Lower producer,4.075,High producer,4.03,
+Human IL-6,MBL-550_label,Kruskal-Wallis,3,HH:10;HL:57;LL:49,0.7139994988491131,0.699772673080437,,,HH,4.03,LL,4.03,
+Human IL-6,MBL-221_label,Kruskal-Wallis,2,XX:1;YX:28;YY:87,,,,,YX,4.075,YY,4.03,Fewer than 3 genotype groups with n ≥ 2 (Kruskal-Wallis not performed; valid groups=2)
+Human IL-6,MBL EXON_label,Kruskal-Wallis,3,AA:68;AO:45;OO:3,3.432093674081169,0.17977542659813078,,,AA,4.03,OO,2.55,
+Human IL-1β,Haplotypes MBL2_label,Kruskal-Wallis,3,Deficient producer:38;High producer:56;Lower producer:22,3.9865119601987757,0.13625107165670716,,,High producer,8.58,Deficient producer,8.1,
+Human IL-1β,MBL-550_label,Kruskal-Wallis,3,HH:10;HL:57;LL:49,0.6078350837477191,0.7379217115835444,,,HH,8.58,LL,8.58,
+Human IL-1β,MBL-221_label,Kruskal-Wallis,2,XX:1;YX:28;YY:87,,,,,YX,8.58,XX,8.1,Fewer than 3 genotype groups with n ≥ 2 (Kruskal-Wallis not performed; valid groups=2)
+Human IL-1β,MBL EXON_label,Kruskal-Wallis,3,AA:68;AO:45;OO:3,6.146300919664682,0.04627513700614343,AA vs AO:0.244942;AA vs OO:0.14455;AO vs OO:0.490308,,AA,8.58,OO,6.07,
+Human IL-8,Haplotypes MBL2_label,Kruskal-Wallis,3,Deficient producer:38;High producer:56;Lower producer:22,4.1598545327090095,0.12493929915880798,,,High producer,10.63,Lower producer,8.91,
+Human IL-8,MBL-550_label,Kruskal-Wallis,3,HH:10;HL:57;LL:49,4.594922227750483,0.10051371291503777,,,HL,10.63,LL,8.91,
+Human IL-8,MBL-221_label,Kruskal-Wallis,2,XX:1;YX:28;YY:87,,,,,XX,13.39,YX,8.91,Fewer than 3 genotype groups with n ≥ 2 (Kruskal-Wallis not performed; valid groups=2)
+Human IL-8,MBL EXON_label,Kruskal-Wallis,3,AA:68;AO:45;OO:3,3.730587039625907,0.15485075145015642,,,AA,10.63,AO,8.91,

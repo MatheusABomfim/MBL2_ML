@@ -1,0 +1,31 @@
+Feature,Comparison,Groups_info,H_stat,p_value,posthoc_matrix,posthoc_pairs,posthoc_significant,note
+Human TNF,Haplotypes_MBL2,1:38;2:22;3:56,1.968708938538691,0.3736803712583416,"pair,adj_pvalue
+1 vs 2:1
+1 vs 3:1
+2 vs 3:0.540937",1 vs 2:1;1 vs 3:1;2 vs 3:0.540937,,
+Human TNF,HAM/TSP,0:96;1:20,0.07496909070468742,0.784234603514332,"pair,adj_pvalue
+0 vs 1:0.787159",0 vs 1:0.787159,,
+Human IL-10,Haplotypes_MBL2,1:38;2:22;3:56,2.117470386984232,0.3468942871293579,"pair,adj_pvalue
+1 vs 2:0.399382
+1 vs 3:1
+2 vs 3:1",1 vs 2:0.399382;1 vs 3:1;2 vs 3:1,,
+Human IL-10,HAM/TSP,0:96;1:20,0.00023138608241864503,0.9878635427618709,"pair,adj_pvalue
+0 vs 1:0.990898",0 vs 1:0.990898,,
+Human IL-6,Haplotypes_MBL2,1:38;2:22;3:56,2.2896928691367964,0.3182727897361253,"pair,adj_pvalue
+1 vs 2:0.451616
+1 vs 3:1
+2 vs 3:0.62453",1 vs 2:0.451616;1 vs 3:1;2 vs 3:0.62453,,
+Human IL-6,HAM/TSP,0:96;1:20,5.2061868544952254,0.022506644263310886,"pair,adj_pvalue
+0 vs 1:0.0227323",0 vs 1:0.0227323,0 vs 1,
+Human IL-1β,Haplotypes_MBL2,1:38;2:22;3:56,3.9865119601987757,0.13625107165670716,"pair,adj_pvalue
+1 vs 2:0.329955
+1 vs 3:0.225488
+2 vs 3:1",1 vs 2:0.329955;1 vs 3:0.225488;2 vs 3:1,,
+Human IL-1β,HAM/TSP,0:96;1:20,1.6132816131669119,0.20403112127800616,"pair,adj_pvalue
+0 vs 1:0.205389",0 vs 1:0.205389,,
+Human IL-8,Haplotypes_MBL2,1:38;2:22;3:56,4.1598545327090095,0.12493929915880798,"pair,adj_pvalue
+1 vs 2:1
+1 vs 3:0.185601
+2 vs 3:0.507772",1 vs 2:1;1 vs 3:0.185601;2 vs 3:0.507772,,
+Human IL-8,HAM/TSP,0:96;1:20,2.5510315587026793,0.11022226849699852,"pair,adj_pvalue
+0 vs 1:0.111072",0 vs 1:0.111072,,
