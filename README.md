@@ -1,2 +1,81 @@
-# MBL2_ML
-Code to evaluate the use of MBL2 as a genetic biomarker through machine learning models to support prognosis in people living with HTLV (PLwHTLV).
+# MBL2 ML-HTLV: Machine Learning for HAM/TSP Prediction
+
+Python codes implementing ten Machine Learning Models (MLMs) to predict progression to HAM/TSP in People Living with HTLV (PLwHTLV).
+
+## 📁 Repository Structure
+
+The repository organizes four scenarios by dataset, each in a separate folder:
+
+- **clinical_dataset**: MBL2 as biomarker (haplotypes) with clinical and demographic data.
+- **MBL2_ILs_dataset**: MBL2 (haplotypes) with interleukin levels (TNF, IL10, IL6, IL1, IL8) and demographics.
+- **MBL2_ILs_significant_variants**: MBL2 (per-locus variants) with IL6 (HAM/TSP-associated) and demographics.
+- **MBL2_non_clinical_dataset**: MBL2 (per-locus variants) with demographics only.
+
+Each folder contains:
+- `datasets/`: Datasets used in the pipeline.
+- `exploratoryanalysis/`: Exploratory data analysis results.
+- `models/`: Trained ML models.
+- `results/`: Performance metrics and XAI outputs.
+- `scripts/`: Jupyter notebooks and auxiliary scripts.
+
+## 📋 Main Notebooks
+
+Four main notebooks per scenario implement the complete pipeline:
+
+- `1_MEST-HTLV_MBL2_CLINICAL_Exploratory_analysis.ipynb`: Exploratory data analysis.
+- `2_MEST-HTLV_MBL2_CLINICAL_Define_models_and_optimization.ipynb`: Model definition and hyperparameter optimization.
+- `3_MEST-HTLV_MBL2_CLINICAL_Evaluation_metrics.ipynb`: Predictive performance evaluation.
+- `4_MEST-HTLV_MBL2_CLINICAL_XAI.ipynb`: Explainable AI (XAI) methods.
+
+## 📊 Data Dictionary
+
+### Demographic and Outcome Variables
+| Column  | Encoding                     |
+|---------|------------------------------|
+| SEX    | M=0, F=1                    |
+| HAMTSP | No myelopathy=0, HAM/TSP=1  |
+
+- Time living with HTLV: In years (continuous variable)
+  
+### MBL2 SNPs dictonary and haplotype encoding (3 functional levels)
+Applied independently per locus (-550, -221, Exon 1):
+ - **SNPs of MBL2:**
+    - **MBL-550:**
+        - HH = 0
+        - HL = 1
+        - LL = 2
+    - **MBL-221:**
+        - YY = 0
+        - YX = 1
+        - XX = 2
+    - **MBL EXON:**
+        - AO = 0
+        - AA = 1
+        - OO = 2
+          
+**Producer Categories (individual level):**
+- **High Producer**: HYA/HYA, HYA/LYA, etc. (high serum levels). --> Coded as 3
+- **Lower Producer**: LXA/LXA, HYA/O (intermediate). --> Coded as 2
+- **Deficient Producer**: LXA/O, OO (low/deficient production). --> Coded as 1
+
+**Haplotype categorization generated according to the literature** 
+- [https://doi.org/10.1111/sji.12444](https://doi.org/10.1111/sji.12444)
+- [https://doi.org/10.1016/j.meegid.2013.03.002](https://doi.org/10.1016/j.meegid.2013.03.002)
+- [https://doi.org/10.1002/jmv.23656](https://doi.org/10.1002/jmv.23656).
+
+### Clinical Symptoms
+- **Urinary symptoms**: Polyuria=1, Dysuria=2, Incontinence=3, Nocturia=4.
+- **Pain**: Nonspecific=1, Joint=2, Lower back=3, Lower limbs=4.
+- **Neurological** (3 classes): Paresthesia=1, Hyperreflexia=2, Spasticity/Neurogenic bladder=3.
+
+## 🚀 Quick Start
+
+1. Clone: `git clone <URL>`.
+2. Install: `pip install -r requirements.txt` (create if needed).
+3. Run notebooks sequentially per scenario.
+
+Start with `1_Exploratory_analysis.ipynb` in Jupyter.
+
+## 🔬 Scientific Context
+
+Evaluates MBL2 as biomarker for HAM/TSP progression in HTLV using ML with demographic, clinical, and interleukin data. Focuses on functional haplotypes and per-locus variants.
