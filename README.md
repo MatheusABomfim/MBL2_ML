@@ -59,6 +59,7 @@ Applied independently per locus (-550, -221, Exon 1):
 - **Deficient Producer**: LXA/O, OO (low/deficient production). --> Coded as 1
 
 **Haplotype categorization generated according to the literature** 
+- [https://doi.org/10.1016/j.humimm.2006.02.030]
 - [https://doi.org/10.1111/sji.12444](https://doi.org/10.1111/sji.12444)
 - [https://doi.org/10.1016/j.meegid.2013.03.002](https://doi.org/10.1016/j.meegid.2013.03.002)
 - [https://doi.org/10.1002/jmv.23656](https://doi.org/10.1002/jmv.23656).
