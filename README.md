@@ -22,7 +22,7 @@ Dataset containing MBL2 haplotypes evaluated as biomarkers, combined with clinic
 Dataset including MBL2 haplotypes, plasma interleukin levels (TNF, IL-10, IL-6, IL-1β, IL-8), and demographic information.
 
 **MBL2_ILs_significant_variants**
-(Manuscript: MBL2-Variants-ILs)
+(Manuscript: MBL2_ILs_significant_variants)
 Dataset comprising per-locus MBL2 genetic variants (MBL-550, MBL-221, MBL EXON), interleukin levels associated with HAM/TSP (IL-6), and demographic variables.
 
 **MBL2_non_clinical_dataset**
