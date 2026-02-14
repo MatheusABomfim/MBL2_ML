@@ -11,6 +11,24 @@ The repository organizes four scenarios by dataset, each in a separate folder:
 - **MBL2_ILs_significant_variants**: MBL2 (per-locus variants) with IL6 (HAM/TSP-associated) and demographics.
 - **MBL2_non_clinical_dataset**: MBL2 (per-locus variants) with demographics only.
 
+For reproducibility and consistency between the analysis scripts and the manuscript, different dataset names were used in the codebase and in the article text. The correspondence between script-level dataset names and manuscript dataset names is described below.
+
+**clinical_dataset**
+(Manuscript: MBL2-Haplotypes-Clinical)
+Dataset containing MBL2 haplotypes evaluated as biomarkers, combined with clinical status (HAM/TSP) and demographic variables.
+
+**MBL2_ILs_dataset**
+(Manuscript: MBL2-Haplotypes-ILs)
+Dataset including MBL2 haplotypes, plasma interleukin levels (TNF, IL-10, IL-6, IL-1β, IL-8), and demographic information.
+
+**MBL2_ILs_significant_variants**
+(Manuscript: MBL2_ILs_significant_variants)
+Dataset comprising per-locus MBL2 genetic variants (MBL-550, MBL-221, MBL EXON), interleukin levels associated with HAM/TSP (IL-6), and demographic variables.
+
+**MBL2_non_clinical_dataset**
+(Manuscript: MBL2-Variants-Demographics)
+Dataset containing per-locus MBL2 genetic variants and demographic variables only, without clinical status or cytokine measurements.
+
 Each folder contains:
 - `datasets/`: Datasets used in the pipeline.
 - `exploratoryanalysis/`: Exploratory data analysis results.
@@ -59,6 +77,7 @@ Applied independently per locus (-550, -221, Exon 1):
 - **Deficient Producer**: LXA/O, OO (low/deficient production). --> Coded as 1
 
 **Haplotype categorization generated according to the literature** 
+- [https://doi.org/10.1016/j.humimm.2006.02.030]
 - [https://doi.org/10.1111/sji.12444](https://doi.org/10.1111/sji.12444)
 - [https://doi.org/10.1016/j.meegid.2013.03.002](https://doi.org/10.1016/j.meegid.2013.03.002)
 - [https://doi.org/10.1002/jmv.23656](https://doi.org/10.1002/jmv.23656).
