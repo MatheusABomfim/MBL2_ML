@@ -1,0 +1,5 @@
+Feature_type,Feature,Test,Control_n,Control_median,Control_IQR,HAM_TSP_n,HAM_TSP_median,HAM_TSP_IQR,H_stat,p_value
+MBL2,Haplotypes MBL2,Chi-square,126,3:56; 1:42; 2:28,NA,27,3:15; 1:11; 2:1,NA,4.967,0.0835
+MBL2,MBL-550,Chi-square,126,1:61; 2:53; 0:12,NA,27,2:16; 1:8; 0:3,NA,3.255,0.1965
+MBL2,MBL-221,Fisher (re-grouped),126,0:97; 1:28; 2:1,NA,27,0:19; 1:8,NA,,0.4654
+MBL2,MBL EXON,Fisher (re-grouped),126,1:68; 0:54; 2:4,NA,27,1:18; 0:9,NA,,0.2869
