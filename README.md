@@ -71,16 +71,26 @@ Applied independently per locus (-550, -221, Exon 1):
         - AA = 1
         - OO = 2
           
-**Producer Categories (individual level):**
-- **High Producer**: HYA/HYA, HYA/LYA, etc. (high serum levels). --> Coded as 3
-- **Lower Producer**: LXA/LXA, HYA/O (intermediate). --> Coded as 2
-- **Deficient Producer**: LXA/O, OO (low/deficient production). --> Coded as 1
+**MBL2 Producer Categories (Individual Level)**
+Genotypes were grouped into three functional categories based on predicted MBL serum levels, considering the combination of high-expression (HYA, LYA) and low-expression (LXA, HYO, LYO) haplotypes. The variant alleles (O) refer to the low-expression haplotypes (LXA, HYO, LYO).
+
+    High Producer (Coded as 3):
+    Individuals carrying two high-expression haplotypes.
+    Examples: HYA/HYA, HYA/LYA, LYA/LYA.
+    → Associated with high serum MBL levels.
+
+    Intermediate Producer (Coded as 2):
+    Individuals carrying one high-expression haplotype and one low-expression haplotype, or the LXA/LXA genotype.
+    Examples: HYA/LXA, LYA/LXA, HYA/HYO, HYA/LYO, LYA/LYO, LXA/LXA.
+    → Associated with intermediate serum MBL levels.
+
+    Low/Deficient Producer (Coded as 1):
+    Individuals carrying two low-expression haplotypes, excluding LXA/LXA.
+    Examples: HYO/LXA, HYO/LYO, LYO/LYO, LXA/LYO.
+    → Associated with low or deficient serum MBL levels.
 
 **Haplotype categorization generated according to the literature** 
-- [https://doi.org/10.1016/j.humimm.2006.02.030]
-- [https://doi.org/10.1111/sji.12444](https://doi.org/10.1111/sji.12444)
-- [https://doi.org/10.1016/j.meegid.2013.03.002](https://doi.org/10.1016/j.meegid.2013.03.002)
-- [https://doi.org/10.1002/jmv.23656](https://doi.org/10.1002/jmv.23656).
+- [https://doi.org/10.1016/j.ijid.2011.04.008](https://doi.org/10.1016/j.ijid.2011.04.008)
 
 ### Clinical Symptoms
 - **Urinary symptoms**: Polyuria=1, Dysuria=2, Incontinence=3, Nocturia=4.
