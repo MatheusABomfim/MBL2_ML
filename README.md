@@ -72,6 +72,7 @@ Applied independently per locus (-550, -221, Exon 1):
         - OO = 2
           
 **MBL2 Producer Categories (Individual Level)**
+
 Genotypes were grouped into three functional categories based on predicted MBL serum levels, considering the combination of high-expression (HYA, LYA) and low-expression (LXA, HYO, LYO) haplotypes. The variant alleles (O) refer to the low-expression haplotypes (LXA, HYO, LYO).
 
     High Producer (Coded as 3):
