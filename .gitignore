@@ -1,18 +1,18 @@
 # MBL2_ILs_dataset
-MBL2_ILs_dataset/results/
-MBL2_ILs_dataset/figures/
+#MBL2_ILs_dataset/results/
+#MBL2_ILs_dataset/figures/
 
 # MBL2_ILs_significant_variants
-MBL2_ILs_significant_variants/results/
-MBL2_ILs_significant_variants/figures/
+#MBL2_ILs_significant_variants/results/
+#MBL2_ILs_significant_variants/figures/
 
 # MBL2_non_clinical_dataset
-MBL2_non_clinical_dataset/results/
-MBL2_non_clinical_dataset/figures/
+#MBL2_non_clinical_dataset/results/
+#MBL2_non_clinical_dataset/figures/
 
 # clinical_dataset
-clinical_dataset/results/
-clinical_dataset/figures/
+#clinical_dataset/results/
+#clinical_dataset/figures/
 
 # permutation_analysis
-permutation_analysis/figures
+#permutation_analysis/figures
