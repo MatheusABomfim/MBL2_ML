@@ -95,7 +95,7 @@ Genotypes were grouped into three functional categories based on predicted MBL s
 
 ### Clinical Symptoms
 - **Urinary symptoms**: Polyuria=1, Dysuria=2, Incontinence=3, Nocturia=4.
-- **Pain**: Nonspecific=1, Joint=2, Lower back=3, Lower limbs=4.
+- **Pain**: Nonspecific=1, Joint=2, Lower back=3 and limbs=3.
 - **Neurological** (3 classes): Paresthesia=1, Hyperreflexia=2, Spasticity/Neurogenic bladder=3.
 
 ## 🚀 Quick Start
