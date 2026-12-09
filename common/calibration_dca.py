@@ -21,7 +21,7 @@ def loo_proba(clf, X, y):
     resampling, so probabilities are honest and comparable.
     """
     pipe = Pipeline([("clf", clf)])
-    return cross_val_predict(pipe, X, y, cv=LeaveOneOut(), method="predict_proba")[:, 1]
+    return cross_val_predict(pipe, X, y, cv=LeaveOneOut(), method="predict_proba", n_jobs=-1)[:, 1]
 
 
 def plot_calibration(y, p, name, out_png, n_bins=10, strategy="uniform"):
