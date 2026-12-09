@@ -1,8 +1,8 @@
 """Calibration plots and decision curve analysis (DCA) for MBL2_ML.
 
 Pure functions, no side effects except explicit file writes in the helpers.
-No third-party deps beyond numpy / pandas / matplotlib / scikit-learn /
-imbalanced-learn (all already in MBL2_ML_environment.yml).
+Deps: numpy / pandas / matplotlib / scikit-learn (all in MBL2_ML_environment.yml).
+Uses sklearn.pipeline.Pipeline (no sampler) — imbalanced-learn not required here.
 """
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.metrics import calibration_curve
 from sklearn.model_selection import LeaveOneOut, cross_val_predict
-from imblearn.pipeline import Pipeline
+from sklearn.pipeline import Pipeline
 
 
 def loo_proba(clf, X, y):
