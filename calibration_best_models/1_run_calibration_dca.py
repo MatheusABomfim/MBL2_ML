@@ -60,7 +60,8 @@ def main():
                     continue
                 cal_png = out_dir / f"calibration_{tag}_{name}.png"
                 dca_png = out_dir / f"dca_{tag}_{name}.png"
-                if os.path.exists(cal_png) and os.path.exists(dca_png):
+                dca_csv = out_dir / f"dca_{tag}_{name}.csv"
+                if os.path.exists(cal_png) and os.path.exists(dca_png) and os.path.exists(dca_csv):
                     print(f"[skip] {scen}/{tag}/{name}: outputs exist")
                     continue
                 try:
@@ -74,7 +75,7 @@ def main():
                 plot_calibration(np.asarray(y), p, name, cal_png)
                 decision_curve_analysis(
                     np.asarray(y), p, dca_png,
-                    out_dir / f"dca_{tag}_{name}.csv",
+                    dca_csv,
                 )
                 print(f"[ok]   {scen}/{tag}/{name}")
         print(f"[done] {scen}")

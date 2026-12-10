@@ -25,8 +25,8 @@ def dca_stats(path):
     t = d["threshold"].values
     nb = d["net_benefit_model"].values
     all_ = d["net_benefit_treat_all"].values
-    wins = t[nb > all_]
     band = (t >= 0.05) & (t <= 0.20)
+    wins = t[band][nb[band] > all_[band]]
     return {
         "nb_max": float(nb.max()),
         "nb_at_010": float(nb[np.argmin(np.abs(t - 0.10))]),

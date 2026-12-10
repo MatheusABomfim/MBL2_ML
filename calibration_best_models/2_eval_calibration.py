@@ -9,7 +9,6 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.calibration import calibration_curve
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import brier_score_loss, roc_auc_score
 
@@ -39,8 +38,15 @@ def calibration_stats(y, p):
     lr = LogisticRegression(C=1e6, solver="lbfgs", max_iter=1000).fit(logit, y)
     slope = float(lr.coef_[0][0])
     intercept = float(lr.intercept_[0])
-    frac_pos, mean_pred = calibration_curve(y, p, n_bins=10, strategy="uniform")
-    ece = float(np.mean(np.abs(frac_pos - mean_pred)))
+    edges = np.linspace(0.0, 1.0, 11)
+    bin_id = np.clip(np.digitize(p, edges[1:-1]), 0, 9)
+    counts = np.bincount(bin_id, minlength=10).astype(float)
+    obs = np.bincount(bin_id, weights=y, minlength=10)
+    pred = np.bincount(bin_id, weights=p, minlength=10)
+    nonempty = counts > 0
+    ece = float(np.sum(counts[nonempty] / len(y) *
+                       np.abs(obs[nonempty] / counts[nonempty] -
+                              pred[nonempty] / counts[nonempty])))
     return brier, auc, slope, intercept, ece
 
 

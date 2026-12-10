@@ -5,12 +5,12 @@ clinical_dataset,MLP,gmean,0.8243684754625556,0.8106232768386541,0.6426003801460
 clinical_dataset,MLP,brier,0.12177198452578289,0.12293164219790353,0.07121312296302042,0.187529931892869,1000,632+ Brier point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile
 clinical_dataset,MLP,slope,0.8731606101250614,0.8731606101250614,0.3276075574185797,1.7771228110791513,1000,OOB bootstrap percentile (no 632+ no-info error defined)
 clinical_dataset,MLP,citl,-1.5199535267570183,-1.5199535267570183,-2.903716614504268,-0.3308461503148345,1000,OOB bootstrap percentile (no 632+ no-info error defined)
-clinical_dataset,MLP,nb_mean_model,0.0897370893191111,0.0897370893191111,0.006012315453901861,0.1768571133210844,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-clinical_dataset,MLP,nb_model_at_10,0.09950875624058006,0.09950875624058006,0.016497220876042287,0.19000910152153697,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-clinical_dataset,MLP,nb_model_at_20,0.0671719797808839,0.0671719797808839,-0.027663754757476736,0.16835029138263172,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-clinical_dataset,MLP,nb_mean_treat_all,0.05138231120864706,0.05138231120864706,-0.039969210373012834,0.1469841959638862,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-clinical_dataset,MLP,nb_treat_all_at_10,0.08486686189995024,0.08486686189995024,-0.0032601102227741846,0.17709416678587492,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-clinical_dataset,MLP,nb_treat_all_at_20,-0.028098306929631407,-0.028098306929631407,-0.12710378172023212,0.07551365078261978,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_mean_model,0.09128428460340686,0.09128428460340686,0.007482378549539454,0.1790851148843171,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_model_at_10,0.09900712117344754,0.09900712117344754,0.016154401154401143,0.18954530087897226,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_model_at_20,0.066817943809983,0.066817943809983,-0.029444014447884415,0.16818181818181818,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_mean_treat_all,0.0531260270640873,0.0531260270640873,-0.03805757534583178,0.14855217977866622,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_treat_all_at_10,0.08394248499277845,0.08394248499277845,-0.004273504273504272,0.1762629487725273,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+clinical_dataset,MLP,nb_treat_all_at_20,-0.030564704383124218,-0.030564704383124218,-0.1298076923076923,0.07329581736909321,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
 clinical_dataset,MLP,nb_treat_none_at_20,0.0,0.0,0.0,0.0,1000,treat-none = 0 by definition
 MBL2_ILs_significant_variants,DT,auc,0.6027086125107541,0.5804877983222506,0.385668202764977,0.7736965090090089,1000,632+ point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile
 MBL2_ILs_significant_variants,DT,auc_hard,0.592409103566856,0.5696608043955328,0.3897034950343774,0.7326816860465115,1000,632+ point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile; hard labels reproduce published value (case-sensitive metric check in notebook)
@@ -18,12 +18,12 @@ MBL2_ILs_significant_variants,DT,gmean,0.5231759292817735,0.5153564703029823,0.0
 MBL2_ILs_significant_variants,DT,brier,0.2997466255194178,0.2997466255194178,0.19471410842293416,0.4440844990079365,1000,632+ Brier point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile
 MBL2_ILs_significant_variants,DT,slope,0.1530035158274254,0.1530035158274254,-0.1447521003760625,1.0273251446319693,1000,OOB bootstrap percentile (no 632+ no-info error defined)
 MBL2_ILs_significant_variants,DT,citl,-1.7379013455588566,-1.7379013455588566,-3.0307464784919977,-0.8971993724770158,1000,OOB bootstrap percentile (no 632+ no-info error defined)
-MBL2_ILs_significant_variants,DT,nb_mean_model,0.051568664875488605,0.051568664875488605,-0.04378674382234787,0.14474811359323553,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_ILs_significant_variants,DT,nb_model_at_10,0.07450880186404621,0.07450880186404621,-0.014000736356942208,0.17153233325682699,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_ILs_significant_variants,DT,nb_model_at_20,-0.0017846423156160167,-0.0017846423156160167,-0.11911013787824469,0.10642643210032048,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_ILs_significant_variants,DT,nb_mean_treat_all,0.04865298129513495,0.04865298129513495,-0.05273147022416499,0.15815134934838007,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_ILs_significant_variants,DT,nb_treat_all_at_10,0.08223387257435055,0.08223387257435055,-0.015571884549598866,0.18786713912356892,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_ILs_significant_variants,DT,nb_treat_all_at_20,-0.03105631572104387,-0.03105631572104387,-0.14093533672979872,0.08761645217824805,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_mean_model,0.053082130026612606,0.053082130026612606,-0.041667334951339265,0.1461381019382323,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_model_at_10,0.07383444001571192,0.07383444001571192,-0.014819819819819825,0.1707915800088233,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_model_at_20,-0.00337192741124848,-0.00337192741124848,-0.12179487179487179,0.10555555555555556,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_mean_treat_all,0.050401714109357586,0.050401714109357586,-0.05079637605731508,0.15969880609240572,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_treat_all_at_10,0.0813068360820014,0.0813068360820014,-0.016597714736012615,0.1870468029004614,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_ILs_significant_variants,DT,nb_treat_all_at_20,-0.03352980940774841,-0.03352980940774841,-0.1436724290780142,0.08542765326301908,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
 MBL2_ILs_significant_variants,DT,nb_treat_none_at_20,0.0,0.0,0.0,0.0,1000,treat-none = 0 by definition
 MBL2_non_clinical_dataset,DT,auc,0.5965565430301166,0.591303628548336,0.4111051693404634,0.755162601626016,1000,632+ point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile
 MBL2_non_clinical_dataset,DT,auc_hard,0.5877067543489155,0.5793275855322167,0.4108288770053476,0.7291692073170731,1000,632+ point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile; hard labels reproduce published value (case-sensitive metric check in notebook)
@@ -31,10 +31,10 @@ MBL2_non_clinical_dataset,DT,gmean,0.5108832848715392,0.507228418892924,0.0,0.71
 MBL2_non_clinical_dataset,DT,brier,0.2730883966144445,0.2730883966144445,0.19850475093027056,0.3835278057042488,1000,632+ Brier point estimate (resubstitution on full-data fit); CI = OOB bootstrap percentile
 MBL2_non_clinical_dataset,DT,slope,0.6814665860208201,0.6814665860208201,-0.13808446821739195,4.711157915444771,1000,OOB bootstrap percentile (no 632+ no-info error defined)
 MBL2_non_clinical_dataset,DT,citl,-1.8500897177048072,-1.8500897177048072,-3.8056739759650866,-0.9436846418180077,1000,OOB bootstrap percentile (no 632+ no-info error defined)
-MBL2_non_clinical_dataset,DT,nb_mean_model,0.05949917518737499,0.05949917518737499,-0.026047167284784997,0.152044743766621,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_non_clinical_dataset,DT,nb_model_at_10,0.08435293267449873,0.08435293267449873,0.002464049917393804,0.17563608951507875,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_non_clinical_dataset,DT,nb_model_at_20,0.002231650703444409,0.002231650703444409,-0.09803611915858418,0.10658040394546882,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_non_clinical_dataset,DT,nb_mean_treat_all,0.05138231120864706,0.05138231120864706,-0.039969210373012834,0.1469841959638862,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_non_clinical_dataset,DT,nb_treat_all_at_10,0.08486686189995024,0.08486686189995024,-0.0032601102227741846,0.17709416678587492,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
-MBL2_non_clinical_dataset,DT,nb_treat_all_at_20,-0.028098306929631407,-0.028098306929631407,-0.12710378172023212,0.07551365078261978,1000,OOB/resub bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_mean_model,0.061307757772873527,0.061307757772873527,-0.023970855675655173,0.1532697403692499,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_model_at_10,0.08358325099453211,0.08358325099453211,0.0016927083333333297,0.17517739440408925,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_model_at_20,0.0004938815513592129,0.0004938815513592129,-0.1000390625,0.10576923076923077,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_mean_treat_all,0.0531260270640873,0.0531260270640873,-0.03805757534583178,0.14855217977866622,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_treat_all_at_10,0.08394248499277845,0.08394248499277845,-0.004273504273504272,0.1762629487725273,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
+MBL2_non_clinical_dataset,DT,nb_treat_all_at_20,-0.030564704383124218,-0.030564704383124218,-0.1298076923076923,0.07329581736909321,1000,OOB bootstrap percentile; NB has no bounded 632+ error scale
 MBL2_non_clinical_dataset,DT,nb_treat_none_at_20,0.0,0.0,0.0,0.0,1000,treat-none = 0 by definition

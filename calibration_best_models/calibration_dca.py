@@ -19,8 +19,8 @@ from sklearn.pipeline import Pipeline
 def loo_proba(clf, X, y):
     """Out-of-sample probabilities via leave-one-out CV.
 
-    Mirrors the repository's bootstrap .632+ protocol: raw X, y, no internal
-    resampling, so probabilities are honest and comparable.
+    Refits the pipeline on n-1 observations and predicts the held-out row.
+    Raw X and y are used; no internal resampling is applied.
     """
     pipe = Pipeline([("clf", clf)])
     return cross_val_predict(pipe, X, y, cv=LeaveOneOut(), method="predict_proba", n_jobs=-1)[:, 1]

@@ -35,7 +35,10 @@ SCENARIOS = {
 }
 N_BOOT = 1000
 SEED = 42
-THRESHOLDS = np.linspace(0.01, 0.99, 100)
+THRESHOLDS = np.unique(np.concatenate([
+    np.linspace(0.01, 0.99, 100),
+    np.array([0.05, 0.10, 0.20]),
+]))
 
 
 def net_benefit(y, p, threshold):
@@ -102,7 +105,7 @@ def score_632plus(oob_err, resub_err, no_info_err):
         R = 1.0
     else:
         denom = no_info_err - resub_err
-        R = (oob_err - resub_err) / denom if denom != 0 else 1.0
+        R = np.clip((oob_err - resub_err) / denom, 0.0, 1.0) if denom != 0 else 1.0
     w = 0.632 / (1.0 - 0.368 * R)
     w = float(np.clip(w, 0, 1))
     return (1.0 - w) * resub_err + w * oob_err
@@ -165,11 +168,11 @@ def summarize(scenario, model, X, y, estimator):
                          for r in results])
         mean_band = vals[:, band].mean(axis=1)
         add(f"nb_mean_{label}", mean_band, float(mean_band.mean()),
-            "OOB/resub bootstrap percentile; NB has no bounded 632+ error scale")
+            "OOB bootstrap percentile; NB has no bounded 632+ error scale")
         for t in (0.10, 0.20):
             k = int(np.argmin(np.abs(THRESHOLDS - t)))
             add(f"nb_{label}_at_{int(t * 100):02d}", vals[:, k], float(vals[:, k].mean()),
-                "OOB/resub bootstrap percentile; NB has no bounded 632+ error scale")
+                "OOB bootstrap percentile; NB has no bounded 632+ error scale")
 
     add("nb_treat_none_at_20", np.zeros(len(results)), 0.0,
         "treat-none = 0 by definition")

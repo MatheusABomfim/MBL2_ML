@@ -1,11 +1,13 @@
 suppressPackageStartupMessages(library(gt))
 
-res_dir <- "C:/Users/mathe/MBL2_ML/calibration_best_models/results"
+args <- commandArgs(trailingOnly = FALSE)
+file_arg <- grep("^--file=", args, value = TRUE)
+here <- if (length(file_arg)) dirname(normalizePath(sub("^--file=", "", file_arg[1]))) else getwd()
+res_dir <- file.path(here, "results")
 out_dir <- res_dir
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 metrics <- read.csv(file.path(res_dir, "bootstrap_632plus_metrics.csv"), stringsAsFactors = FALSE)
-nb <- read.csv(file.path(res_dir, "bootstrap_632plus_nb.csv"), stringsAsFactors = FALSE)
 cal <- read.csv(file.path(res_dir, "calibration_metrics.csv"), stringsAsFactors = FALSE)
 
 models <- data.frame(
@@ -14,6 +16,12 @@ models <- data.frame(
   label = c("Clinical / MLP", "Sig-Cyt / DT", "Variants-Dem / DT"),
   stringsAsFactors = FALSE
 )
+
+keys <- paste(models$scenario, models$model)
+missing_metrics <- keys[!keys %in% paste(metrics$scenario, metrics$model)]
+missing_cal <- keys[!keys %in% paste(cal$scenario, cal$model)]
+if (length(missing_metrics)) stop("Missing bootstrap metric rows for: ", paste(missing_metrics, collapse = ", "))
+if (length(missing_cal)) stop("Missing calibration rows for: ", paste(missing_cal, collapse = ", "))
 
 fmt_ci <- function(est, lo, hi, d = 3) {
   pattern <- paste0("%.", d, "f (%.", d, "f\u2013%.", d, "f)")

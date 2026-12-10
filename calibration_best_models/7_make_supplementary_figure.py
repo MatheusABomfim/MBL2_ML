@@ -124,7 +124,7 @@ def make_s7():
         # --- B: DCA with CIs and true-risk axis ---
         ax = fig.add_subplot(gs[1, j])
         band = NB_CI[(NB_CI["scenario"] == scenario) & (NB_CI["model"] == cfg["model"])].sort_values("threshold")
-        band = band[band["threshold"] <= 0.50]
+        band = band[band["threshold"] <= 0.25]
         t = band["threshold"].to_numpy()
         for series, ycol, lcol, hcol in (
             ("nb_model", "nb_model", "nb_model_lo", "nb_model_hi"),
@@ -144,8 +144,10 @@ def make_s7():
                         color="0.4", alpha=0.12)
         ax.plot(t, band["nb_treat_none"], "k:", lw=1.5, label="Treat none")
         ax.axvspan(0.05, 0.20, color="0.9", alpha=0.35)
-        ax.set_xlim(0.01, 0.50)
-        ax.set_ylim(-0.10, 0.20)
+        ax.set_xlim(0.01, 0.25)
+        y_min = min(band["nb_model_lo"].min(), band["nb_treat_all_lo"].min(), 0.0)
+        y_max = max(band["nb_model_hi"].max(), band["nb_treat_all_hi"].max(), 0.0)
+        ax.set_ylim(max(-0.30, y_min - 0.02), min(0.30, y_max + 0.02))
         ax.set_xlabel("Threshold probability (model scale)")
         ax.set_ylabel("Net benefit")
         ax.legend(loc="upper right", fontsize=7)
@@ -153,7 +155,7 @@ def make_s7():
 
         ax2 = ax.twiny()
         ax2.set_xlim(ax.get_xlim())
-        ticks = np.array([0.05, 0.10, 0.20, 0.30, 0.40, 0.50])
+        ticks = np.array([0.05, 0.10, 0.15, 0.20, 0.25])
         ax2.set_xticks(ticks)
         ax2.set_xticklabels([f"{true_risk(t_, cfg['prevalence']):.3f}" for t_ in ticks], fontsize=7)
         ax2.set_xlabel("Approx. true risk (prevalence offset)", fontsize=8)

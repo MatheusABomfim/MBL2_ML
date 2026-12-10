@@ -2,7 +2,7 @@
   - MBL2-Haplotypes-Clinical      -> MLP
   - MBL2-Variants-Demographics    -> DT
   - MBL2_Significant_Cytokines    -> DT
-  - MBL2_Cytokines                -> no model met selection criteria
+  - MBL2_ILs_dataset              -> no model met selection criteria (MBL2-Haplotypes-ILs)
 
 Additive only: reads existing metric tables + calibration-DCA outputs,
 writes calibration_best_models/results/best_models_summary.csv.
@@ -50,7 +50,7 @@ def main():
             metric_values = {k: "" for k in METRIC_COLUMNS}
 
         tag = Path(dataset).stem
-        results = Path("calibration_best_models") / "results" / scenario
+        results = RESULTS / scenario
         row_out = {
             "scenario": scenario,
             "manuscript_name": manuscript,
