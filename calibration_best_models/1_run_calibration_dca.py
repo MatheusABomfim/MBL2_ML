@@ -3,7 +3,7 @@
 Additive only: does NOT modify existing notebooks, models or datasets.
 Outputs figures/CSV into calibration_best_models/results/<scenario>/.
 
-Run: python calibration_best_models/run_calibration_dca.py
+Run: python calibration_best_models/1_run_calibration_dca.py
 """
 import os
 from pathlib import Path

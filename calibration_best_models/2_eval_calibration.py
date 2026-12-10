@@ -1,7 +1,7 @@
 """Calibration metrics (LOO probabilities) for all models in all scenarios.
 
 Writes calibration_best_models/results/calibration_metrics.csv.
-Run: python calibration_best_models/eval_calibration.py
+Run: python calibration_best_models/2_eval_calibration.py
 """
 import warnings
 from pathlib import Path

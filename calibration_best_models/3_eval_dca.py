@@ -1,7 +1,7 @@
 """DCA summary for all models in all scenarios, merged with calibration metrics.
 
 Writes calibration_best_models/results/dca_summary.csv.
-Run: python calibration_best_models/eval_dca.py
+Run: python calibration_best_models/3_eval_dca.py
 """
 from pathlib import Path
 

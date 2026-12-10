@@ -9,7 +9,7 @@ Source of truth: 'Artigo MBL2 ML Einstein_submetido.md' (Results/Discussion):
 Additive only: reads existing metric tables + calibration-DCA outputs,
 writes calibration_best_models/results/best_models_summary.csv.
 
-Run: python calibration_best_models/summarize_best_models.py
+Run: python calibration_best_models/5_summarize_best_models.py
 """
 from pathlib import Path
 

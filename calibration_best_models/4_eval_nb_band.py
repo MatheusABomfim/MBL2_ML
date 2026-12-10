@@ -1,7 +1,7 @@
 """Net benefit in the clinically relevant 0.05-0.20 threshold band.
 
 Reads DCA CSVs from calibration_best_models/results/<scenario>/.
-Run: python calibration_best_models/eval_nb_band.py
+Run: python calibration_best_models/4_eval_nb_band.py
 """
 from pathlib import Path
 

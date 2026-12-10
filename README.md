@@ -45,6 +45,34 @@ Four main notebooks per scenario implement the complete pipeline:
 - `3_MEST-HTLV_MBL2_CLINICAL_Evaluation_metrics.ipynb`: Predictive performance evaluation.
 - `4_MEST-HTLV_MBL2_CLINICAL_XAI.ipynb`: Explainable AI (XAI) methods.
 
+## 🧪 Calibration, DCA and Supplementary Outputs
+
+Scripts in `calibration_best_models/` run after the main notebooks and consume the trained models in each scenario folder. `calibration_dca.py` is the shared helper imported by steps 1, 2 and 7; it is not run directly. Run the numbered scripts in order:
+
+| Step | Script | Purpose | Main output |
+|------|--------|---------|-------------|
+| 1 | `1_run_calibration_dca.py` | calibration curves and DCA curves per scenario | `results/<scenario>/*.png`, `dca_*.csv` |
+| 2 | `2_eval_calibration.py` | leave-one-out calibration metrics | `results/calibration_metrics.csv` |
+| 3 | `3_eval_dca.py` | DCA summary merged with calibration metrics | `results/dca_summary.csv` |
+| 4 | `4_eval_nb_band.py` | mean net benefit in the 0.05–0.20 band | console output |
+| 5 | `5_summarize_best_models.py` | article-selected model per scenario | `results/best_models_summary.csv` |
+| 6 | `6_bootstrap_632plus_metrics.py` | 1,000-replicate bootstrap .632+ CIs | `results/bootstrap_632plus_metrics.csv`, `results/bootstrap_632plus_nb.csv` |
+| 7 | `7_make_supplementary_figure.py` | Figures S7/S8 and combined data CSV | `results/figure_S7_best_models.*`, `results/figure_S8_auc_comparison.*`, `results/figures_tables_S7_S8_S9_data.csv` |
+| 8 | `8_make_supplementary_table_s9.R` | Supplementary Table S9 as `gt` HTML/CSV | `results/table_S9_metrics_632plus*.html`, `results/table_S9_metrics_632plus*.csv`, `results/table_S9_legend.md` |
+
+```bash
+python calibration_best_models/1_run_calibration_dca.py
+python calibration_best_models/2_eval_calibration.py
+python calibration_best_models/3_eval_dca.py
+python calibration_best_models/4_eval_nb_band.py
+python calibration_best_models/5_summarize_best_models.py
+python calibration_best_models/6_bootstrap_632plus_metrics.py
+python calibration_best_models/7_make_supplementary_figure.py
+Rscript calibration_best_models/8_make_supplementary_table_s9.R
+```
+
+Steps 5 and 6 are independent; steps 7 and 8 need steps 2 and 6. Step 8 needs R 4.4.1 with `gt`; Python dependencies are in `MBL2_ML_environment.yml`.
+
 ## 📊 Data Dictionary
 
 ### Demographic and Outcome Variables
@@ -103,6 +131,7 @@ Genotypes were grouped into three functional categories based on predicted MBL s
 1. Clone: `git clone <URL>`.
 2. Install: `pip install -r requirements.txt` (create if needed).
 3. Run notebooks sequentially per scenario.
+4. For calibration, DCA and supplementary outputs, run the numbered scripts in `calibration_best_models/` in order (see "Calibration, DCA and Supplementary Outputs" above).
 
 Start with `1_Exploratory_analysis.ipynb` in Jupyter.
 
