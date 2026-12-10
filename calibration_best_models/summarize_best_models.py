@@ -7,13 +7,17 @@ Source of truth: 'Artigo MBL2 ML Einstein_submetido.md' (Results/Discussion):
   - MBL2_Cytokines                -> no model met selection criteria
 
 Additive only: reads existing metric tables + calibration-DCA outputs,
-writes best_models_summary.csv at the repo root.
+writes calibration_best_models/results/best_models_summary.csv.
 
-Run from repo root: python summarize_best_models.py
+Run: python calibration_best_models/summarize_best_models.py
 """
-import os
+from pathlib import Path
 
 import pandas as pd
+
+HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parent
+RESULTS = HERE / "results"
 
 SCENARIOS = {
     "clinical_dataset": ("MBL2-Haplotypes-Clinical", "df_RUS_K6_PCA.csv", "MLP", "selected"),
@@ -35,8 +39,8 @@ METRIC_COLUMNS = {
 def main():
     rows = []
     for scenario, (manuscript, dataset, model, status) in SCENARIOS.items():
-        ranking = pd.read_csv(os.path.join(scenario, "models", "ranking_bootstrap_632_fullX.csv"))
-        metrics = pd.read_csv(os.path.join(scenario, "models", "evaluation_bootstrap_632_fullX.csv"))
+        ranking = pd.read_csv(REPO_ROOT / scenario / "models" / "ranking_bootstrap_632_fullX.csv")
+        metrics = pd.read_csv(REPO_ROOT / scenario / "models" / "evaluation_bootstrap_632_fullX.csv")
 
         if model:
             rank_row = ranking.loc[ranking["classifier"] == model]
@@ -47,8 +51,8 @@ def main():
             rank = ""
             metric_values = {k: "" for k in METRIC_COLUMNS}
 
-        tag = os.path.splitext(dataset)[0]
-        results = os.path.join(scenario, "results")
+        tag = Path(dataset).stem
+        results = Path("calibration_best_models") / "results" / scenario
         row_out = {
             "scenario": scenario,
             "manuscript_name": manuscript,
@@ -57,14 +61,14 @@ def main():
             "article_status": status,
             "bootstrap_rank": rank,
             **metric_values,
-            "calibration_png": os.path.join(results, f"calibration_{tag}_{model}.png") if model else "",
-            "dca_png": os.path.join(results, f"dca_{tag}_{model}.png") if model else "",
-            "dca_csv": os.path.join(results, f"dca_{tag}_{model}.csv") if model else "",
+            "calibration_png": str(results / f"calibration_{tag}_{model}.png") if model else "",
+            "dca_png": str(results / f"dca_{tag}_{model}.png") if model else "",
+            "dca_csv": str(results / f"dca_{tag}_{model}.csv") if model else "",
         }
         rows.append(row_out)
 
     out = pd.DataFrame(rows)
-    out_path = "best_models_summary.csv"
+    out_path = RESULTS / "best_models_summary.csv"
     out.to_csv(out_path, index=False)
     print(out[["scenario", "article_model", "article_status", "g_mean", "auc_roc"]].to_string(index=False))
     print(f"[done] {out_path}")

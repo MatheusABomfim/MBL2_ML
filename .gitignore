@@ -16,3 +16,6 @@
 
 # permutation_analysis
 #permutation_analysis/figures
+
+# Python caches
+__pycache__/
