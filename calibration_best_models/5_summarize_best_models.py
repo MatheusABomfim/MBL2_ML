@@ -1,6 +1,4 @@
 """One row per scenario: model selected in the submitted article.
-
-Source of truth: 'Artigo MBL2 ML Einstein_submetido.md' (Results/Discussion):
   - MBL2-Haplotypes-Clinical      -> MLP
   - MBL2-Variants-Demographics    -> DT
   - MBL2_Significant_Cytokines    -> DT
