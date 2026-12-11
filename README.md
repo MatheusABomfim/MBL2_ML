@@ -75,17 +75,17 @@ Applied independently per locus (-550, -221, Exon 1):
 
 Genotypes were grouped into three functional categories based on predicted MBL serum levels, considering the combination of high-expression (HYA, LYA) and low-expression (LXA, HYO, LYO) haplotypes. The variant alleles (O) refer to the low-expression haplotypes (LXA, HYO, LYO).
 
-    High Producer (Coded as 3):
+    High Producer (Coded as 2):
     Individuals carrying two high-expression haplotypes.
     Examples: HYA/HYA, HYA/LYA, LYA/LYA.
     → Associated with high serum MBL levels.
 
-    Intermediate Producer (Coded as 2):
+    Intermediate Producer (Coded as 1):
     Individuals carrying one high-expression haplotype and one low-expression haplotype, or the LXA/LXA genotype.
     Examples: HYA/LXA, LYA/LXA, HYA/HYO, HYA/LYO, LYA/LYO, LXA/LXA.
     → Associated with intermediate serum MBL levels.
 
-    Low/Deficient Producer (Coded as 1):
+    Low/Deficient Producer (Coded as 0):
     Individuals carrying two low-expression haplotypes, excluding LXA/LXA.
     Examples: HYO/LXA, HYO/LYO, LYO/LYO, LXA/LYO.
     → Associated with low or deficient serum MBL levels.
